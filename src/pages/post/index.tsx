@@ -19,7 +19,7 @@ import swal from "sweetalert";
 import { Formik, Field, ErrorMessage, Form, FormikHelpers } from "formik";
 import * as Yup from "yup";
 
-const inter = Inter({ subsets: ["latin"], weight: "400" });
+const inter = Inter({ subsets: ["latin"] });
 
 const Post = () => {
   const [loading, setLoading] = useState<boolean>(true);
